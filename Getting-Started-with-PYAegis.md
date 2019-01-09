@@ -11,4 +11,4 @@ You can follow the instructions step by step to install PYAegis in your project.
 At this point, PYAegis has add in your project. And let PYAegis to project your project stability.
 
 ## More
-You can find more articles like this [on the wiki](https://github.com/AFNetworking/AFNetworking/wiki).
+You can find more articles like this [on the wiki](https://github.com/Pluto-Y/PYAegis/wiki/What-we-protect).
