@@ -1,4 +1,7 @@
-## PYACrashTypeContainer
+- [PYACrashTypeContainer](#PYACrashTypeContainer)
+- [PYACrashTypeString](#PYACrashTypeString)
+
+## <a id="PYACrashTypeContainer"></a>PYACrashTypeContainer
 | PYACrashType | protect Class Name | 
 | :--- | :--- |
 | PYACrashTypeContainer | [NSArray](https://github.com/Pluto-Y/PYAegis/wiki/NSArray) |
@@ -9,7 +12,7 @@
 | PYACrashTypeContainer | [NSMutableSet](https://github.com/Pluto-Y/PYAegis/wiki/NSMutableSet) |
 | PYACrashTypeContainer | [NSCountedSet](https://github.com/Pluto-Y/PYAegis/wiki/NSCountedSet) |
 
-## PYACrashTypeString
+## <a id="PYACrashTypeString"></a>PYACrashTypeString
 | PYACrashType | protect Class Name | 
 | :--- | :--- |
 | PYACrashTypeString | [NSString](https://github.com/Pluto-Y/PYAegis/wiki/NSString) |
