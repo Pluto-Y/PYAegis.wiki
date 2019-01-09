@@ -12,6 +12,8 @@ Protect your project not crash when exception for `unrecognized selector`<br>
 
 ## <a id="PYACrashTypeKVO"></a>PYACrashTypeKVO
 ## <a id="PYACrashTypeTimer"></a>PYACrashTypeTimer
+PYAegis will auto `invalidate` and set to `nil` for `NSTimer`, when the target on the timer has released.
+
 ## <a id="PYACrashTypeNotification"></a>PYACrashTypeNotification
 
 ## <a id="PYACrashTypeContainer"></a>PYACrashTypeContainer
