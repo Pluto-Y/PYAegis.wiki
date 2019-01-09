@@ -7,6 +7,9 @@
 - [PYACrashTypeString](#PYACrashTypeString)
 
 ## <a id="PYACrashTypeUnrecognizedSelector"></a>PYACrashTypeUnrecognizedSelector
+Protect exception for 'unrecognized selector'<br>
+**Note:** PYAegis will ignore if the subclass has overrirde `forwardInvocation:`
+
 ## <a id="PYACrashTypeKVO"></a>PYACrashTypeKVO
 ## <a id="PYACrashTypeTimer"></a>PYACrashTypeTimer
 ## <a id="PYACrashTypeNotification"></a>PYACrashTypeNotification
