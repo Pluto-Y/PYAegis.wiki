@@ -7,14 +7,20 @@
 - [PYACrashTypeString](#PYACrashTypeString)
 
 ## <a id="PYACrashTypeUnrecognizedSelector"></a>PYACrashTypeUnrecognizedSelector
-Protect your project not crash when exception for `unrecognized selector`<br>
+PYAegis protect your project not crash when exception for `unrecognized selector`<br>
 **Note:** PYAegis will ignore to handle if the subclass has overrirde `forwardInvocation:`
 
 ## <a id="PYACrashTypeKVO"></a>PYACrashTypeKVO
+PYAegis protect for KVO in below situation:
+- Duplicate add the observer
+- Remove unregistered observer
+- Auto `removeObserver` when observer has been release
+
 ## <a id="PYACrashTypeTimer"></a>PYACrashTypeTimer
-PYAegis will auto `invalidate` and set to `nil` for `NSTimer`, when the target on the timer has released.
+PYAegis auto `invalidate` and set to `nil` for `NSTimer` instance, when the target on the timer has released.
 
 ## <a id="PYACrashTypeNotification"></a>PYACrashTypeNotification
+PYAegis auto `removeObserver` when target has `dealloc` for `NSNotification`.
 
 ## <a id="PYACrashTypeContainer"></a>PYACrashTypeContainer
 | PYACrashType | Protect Class Name | 
