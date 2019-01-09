@@ -1,9 +1,10 @@
 You can follow the instructions step by step to install PYAegis in your project.
 
 ## Step 1: Add PYAegis to project
- - For use CocoaPods
-
- - For use source code
+- For use CocoaPods
+  - specify it in your **Profile** - `pod 'PYAegis'`
+- For use source code
+  - add all code under `PYAegis` folder to your project
 
 
 ## Step 2: Done
